@@ -1,0 +1,3042 @@
+{
+  "languages": [
+    {
+      "id": 1,
+      "code": "english",
+      "name": "英语",
+      "flag": "🇬🇧"
+    },
+    {
+      "id": 2,
+      "code": "japanese",
+      "name": "日语",
+      "flag": "🇯🇵"
+    },
+    {
+      "id": 3,
+      "code": "korean",
+      "name": "韩语",
+      "flag": "🇰🇷"
+    }
+  ],
+  "users": [
+    {
+      "id": 1,
+      "email": "test@test.com",
+      "password_hash": "$2a$10$EjLbZE6TObuzcxGOifwbEuzFNWAH0ysjsY0aB1z1sIdbduRD.QMwe",
+      "nickname": "测试用户",
+      "target_language_id": 1,
+      "total_points": 0,
+      "current_streak": 0,
+      "created_at": "2026-06-05T13:35:59.830Z"
+    }
+  ],
+  "courses": [
+    {
+      "id": 1,
+      "title": "英语入门基础",
+      "description": "从字母和基础发音开始，掌握日常问候用语",
+      "language_id": 1,
+      "level": "beginner",
+      "sort_order": 1
+    },
+    {
+      "id": 2,
+      "title": "英语日常会话",
+      "description": "学习购物、点餐、问路等日常场景对话",
+      "language_id": 1,
+      "level": "beginner",
+      "sort_order": 2
+    },
+    {
+      "id": 3,
+      "title": "英语进阶语法",
+      "description": "掌握时态、从句等中级语法知识",
+      "language_id": 1,
+      "level": "intermediate",
+      "sort_order": 3
+    },
+    {
+      "id": 4,
+      "title": "英语商务沟通",
+      "description": "学习商务邮件、会议、谈判等职场英语",
+      "language_id": 1,
+      "level": "intermediate",
+      "sort_order": 4
+    },
+    {
+      "id": 5,
+      "title": "英语高级阅读",
+      "description": "阅读原版文章、新闻，提升阅读理解能力",
+      "language_id": 1,
+      "level": "advanced",
+      "sort_order": 5
+    },
+    {
+      "id": 6,
+      "title": "日语五十音图",
+      "description": "学习平假名和片假名的读写",
+      "language_id": 2,
+      "level": "beginner",
+      "sort_order": 1
+    },
+    {
+      "id": 7,
+      "title": "日语基础会话",
+      "description": "掌握自我介绍、购物、问路等基础对话",
+      "language_id": 2,
+      "level": "beginner",
+      "sort_order": 2
+    },
+    {
+      "id": 8,
+      "title": "日语中级语法",
+      "description": "学习日语敬语、条件形、使役形等",
+      "language_id": 2,
+      "level": "intermediate",
+      "sort_order": 3
+    },
+    {
+      "id": 9,
+      "title": "日语商务日语",
+      "description": "学习职场日语和商务礼仪",
+      "language_id": 2,
+      "level": "intermediate",
+      "sort_order": 4
+    },
+    {
+      "id": 10,
+      "title": "日语高级阅读",
+      "description": "阅读日文小说、新闻，提升阅读理解能力",
+      "language_id": 2,
+      "level": "advanced",
+      "sort_order": 5
+    },
+    {
+      "id": 11,
+      "title": "韩语基础发音",
+      "description": "学习韩文字母和基础发音规则",
+      "language_id": 3,
+      "level": "beginner",
+      "sort_order": 1
+    },
+    {
+      "id": 12,
+      "title": "韩语日常会话",
+      "description": "掌握日常问候、购物、点餐等基础对话",
+      "language_id": 3,
+      "level": "beginner",
+      "sort_order": 2
+    },
+    {
+      "id": 13,
+      "title": "韩语中级语法",
+      "description": "学习韩语连接词尾、间接引语等",
+      "language_id": 3,
+      "level": "intermediate",
+      "sort_order": 3
+    },
+    {
+      "id": 14,
+      "title": "韩语职场韩语",
+      "description": "学习职场韩语和商务礼仪",
+      "language_id": 3,
+      "level": "intermediate",
+      "sort_order": 4
+    },
+    {
+      "id": 15,
+      "title": "韩语高级阅读",
+      "description": "阅读韩文新闻、文学作品，提升阅读理解能力",
+      "language_id": 3,
+      "level": "advanced",
+      "sort_order": 5
+    }
+  ],
+  "units": [
+    {
+      "id": 1,
+      "course_id": 1,
+      "title": "字母与发音",
+      "order": 0,
+      "type": "vocabulary"
+    },
+    {
+      "id": 2,
+      "course_id": 1,
+      "title": "问候与介绍",
+      "order": 0,
+      "type": "speaking"
+    },
+    {
+      "id": 3,
+      "course_id": 1,
+      "title": "基础语法：Be动词",
+      "order": 0,
+      "type": "grammar"
+    },
+    {
+      "id": 4,
+      "course_id": 1,
+      "title": "听力入门",
+      "order": 0,
+      "type": "listening"
+    },
+    {
+      "id": 5,
+      "course_id": 6,
+      "title": "あ行假名",
+      "order": 0,
+      "type": "vocabulary"
+    },
+    {
+      "id": 6,
+      "course_id": 6,
+      "title": "か行假名",
+      "order": 0,
+      "type": "vocabulary"
+    },
+    {
+      "id": 7,
+      "course_id": 6,
+      "title": "基础问候语",
+      "order": 0,
+      "type": "speaking"
+    },
+    {
+      "id": 8,
+      "course_id": 6,
+      "title": "日语听力入门",
+      "order": 0,
+      "type": "listening"
+    },
+    {
+      "id": 9,
+      "course_id": 11,
+      "title": "基础辅音",
+      "order": 0,
+      "type": "vocabulary"
+    },
+    {
+      "id": 10,
+      "course_id": 11,
+      "title": "基础元音",
+      "order": 0,
+      "type": "vocabulary"
+    },
+    {
+      "id": 11,
+      "course_id": 11,
+      "title": "基础问候语",
+      "order": 0,
+      "type": "speaking"
+    },
+    {
+      "id": 12,
+      "course_id": 11,
+      "title": "韩语听力入门",
+      "order": 0,
+      "type": "listening"
+    },
+    {
+      "id": 13,
+      "course_id": 2,
+      "title": "购物用语",
+      "order": 0,
+      "type": "vocabulary"
+    },
+    {
+      "id": 14,
+      "course_id": 2,
+      "title": "餐厅点餐",
+      "order": 0,
+      "type": "grammar"
+    },
+    {
+      "id": 15,
+      "course_id": 2,
+      "title": "问路指路",
+      "order": 0,
+      "type": "speaking"
+    },
+    {
+      "id": 16,
+      "course_id": 2,
+      "title": "交通出行",
+      "order": 0,
+      "type": "listening"
+    },
+    {
+      "id": 17,
+      "course_id": 3,
+      "title": "一般现在时",
+      "order": 0,
+      "type": "vocabulary"
+    },
+    {
+      "id": 18,
+      "course_id": 3,
+      "title": "现在进行时",
+      "order": 0,
+      "type": "grammar"
+    },
+    {
+      "id": 19,
+      "course_id": 3,
+      "title": "过去时态",
+      "order": 0,
+      "type": "speaking"
+    },
+    {
+      "id": 20,
+      "course_id": 3,
+      "title": "将来时态",
+      "order": 0,
+      "type": "listening"
+    },
+    {
+      "id": 21,
+      "course_id": 4,
+      "title": "商务邮件",
+      "order": 0,
+      "type": "vocabulary"
+    },
+    {
+      "id": 22,
+      "course_id": 4,
+      "title": "会议英语",
+      "order": 0,
+      "type": "grammar"
+    },
+    {
+      "id": 23,
+      "course_id": 4,
+      "title": "电话沟通",
+      "order": 0,
+      "type": "speaking"
+    },
+    {
+      "id": 24,
+      "course_id": 4,
+      "title": "谈判技巧",
+      "order": 0,
+      "type": "listening"
+    },
+    {
+      "id": 25,
+      "course_id": 5,
+      "title": "新闻报道",
+      "order": 0,
+      "type": "vocabulary"
+    },
+    {
+      "id": 26,
+      "course_id": 5,
+      "title": "科技文章",
+      "order": 0,
+      "type": "grammar"
+    },
+    {
+      "id": 27,
+      "course_id": 5,
+      "title": "文学作品",
+      "order": 0,
+      "type": "speaking"
+    },
+    {
+      "id": 28,
+      "course_id": 5,
+      "title": "学术论文",
+      "order": 0,
+      "type": "listening"
+    },
+    {
+      "id": 29,
+      "course_id": 7,
+      "title": "自我介绍",
+      "order": 0,
+      "type": "vocabulary"
+    },
+    {
+      "id": 30,
+      "course_id": 7,
+      "title": "购物对话",
+      "order": 0,
+      "type": "grammar"
+    },
+    {
+      "id": 31,
+      "course_id": 7,
+      "title": "餐厅点餐",
+      "order": 0,
+      "type": "speaking"
+    },
+    {
+      "id": 32,
+      "course_id": 7,
+      "title": "问路指路",
+      "order": 0,
+      "type": "listening"
+    },
+    {
+      "id": 33,
+      "course_id": 8,
+      "title": "敬语基础",
+      "order": 0,
+      "type": "vocabulary"
+    },
+    {
+      "id": 34,
+      "course_id": 8,
+      "title": "条件形",
+      "order": 0,
+      "type": "grammar"
+    },
+    {
+      "id": 35,
+      "course_id": 8,
+      "title": "使役形",
+      "order": 0,
+      "type": "speaking"
+    },
+    {
+      "id": 36,
+      "course_id": 8,
+      "title": "被动形",
+      "order": 0,
+      "type": "listening"
+    },
+    {
+      "id": 37,
+      "course_id": 9,
+      "title": "商务邮件",
+      "order": 0,
+      "type": "vocabulary"
+    },
+    {
+      "id": 38,
+      "course_id": 9,
+      "title": "会议日语",
+      "order": 0,
+      "type": "grammar"
+    },
+    {
+      "id": 39,
+      "course_id": 9,
+      "title": "电话应对",
+      "order": 0,
+      "type": "speaking"
+    },
+    {
+      "id": 40,
+      "course_id": 9,
+      "title": "商务礼仪",
+      "order": 0,
+      "type": "listening"
+    },
+    {
+      "id": 41,
+      "course_id": 10,
+      "title": "新闻阅读",
+      "order": 0,
+      "type": "vocabulary"
+    },
+    {
+      "id": 42,
+      "course_id": 10,
+      "title": "小说鉴赏",
+      "order": 0,
+      "type": "grammar"
+    },
+    {
+      "id": 43,
+      "course_id": 10,
+      "title": "商务文书",
+      "order": 0,
+      "type": "speaking"
+    },
+    {
+      "id": 44,
+      "course_id": 10,
+      "title": "学术文章",
+      "order": 0,
+      "type": "listening"
+    },
+    {
+      "id": 45,
+      "course_id": 12,
+      "title": "日常问候",
+      "order": 0,
+      "type": "vocabulary"
+    },
+    {
+      "id": 46,
+      "course_id": 12,
+      "title": "购物对话",
+      "order": 0,
+      "type": "grammar"
+    },
+    {
+      "id": 47,
+      "course_id": 12,
+      "title": "餐厅点餐",
+      "order": 0,
+      "type": "speaking"
+    },
+    {
+      "id": 48,
+      "course_id": 12,
+      "title": "问路指路",
+      "order": 0,
+      "type": "listening"
+    },
+    {
+      "id": 49,
+      "course_id": 13,
+      "title": "连接词尾",
+      "order": 0,
+      "type": "vocabulary"
+    },
+    {
+      "id": 50,
+      "course_id": 13,
+      "title": "间接引语",
+      "order": 0,
+      "type": "grammar"
+    },
+    {
+      "id": 51,
+      "course_id": 13,
+      "title": "使动形",
+      "order": 0,
+      "type": "speaking"
+    },
+    {
+      "id": 52,
+      "course_id": 13,
+      "title": "被动形",
+      "order": 0,
+      "type": "listening"
+    },
+    {
+      "id": 53,
+      "course_id": 14,
+      "title": "商务邮件",
+      "order": 0,
+      "type": "vocabulary"
+    },
+    {
+      "id": 54,
+      "course_id": 14,
+      "title": "会议韩语",
+      "order": 0,
+      "type": "grammar"
+    },
+    {
+      "id": 55,
+      "course_id": 14,
+      "title": "电话应对",
+      "order": 0,
+      "type": "speaking"
+    },
+    {
+      "id": 56,
+      "course_id": 14,
+      "title": "商务礼仪",
+      "order": 0,
+      "type": "listening"
+    },
+    {
+      "id": 57,
+      "course_id": 15,
+      "title": "新闻阅读",
+      "order": 0,
+      "type": "vocabulary"
+    },
+    {
+      "id": 58,
+      "course_id": 15,
+      "title": "文学作品",
+      "order": 0,
+      "type": "grammar"
+    },
+    {
+      "id": 59,
+      "course_id": 15,
+      "title": "商务文书",
+      "order": 0,
+      "type": "speaking"
+    },
+    {
+      "id": 60,
+      "course_id": 15,
+      "title": "学术文章",
+      "order": 0,
+      "type": "listening"
+    }
+  ],
+  "exercises": [
+    {
+      "id": 1,
+      "unit_id": 1,
+      "type": "flashcard",
+      "question": "Apple",
+      "options": "",
+      "answer": "苹果"
+    },
+    {
+      "id": 2,
+      "unit_id": 1,
+      "type": "flashcard",
+      "question": "Book",
+      "options": "",
+      "answer": "书"
+    },
+    {
+      "id": 3,
+      "unit_id": 1,
+      "type": "choice",
+      "question": "\"Cat\" 的中文意思是？",
+      "options": "[\"猫\",\"狗\",\"鸟\",\"鱼\"]",
+      "answer": "猫"
+    },
+    {
+      "id": 4,
+      "unit_id": 1,
+      "type": "fill",
+      "question": "D__g (填写完整单词，中文意思：狗)",
+      "options": "",
+      "answer": "Dog"
+    },
+    {
+      "id": 5,
+      "unit_id": 1,
+      "type": "listen",
+      "question": "Hello",
+      "options": "",
+      "answer": "你好"
+    },
+    {
+      "id": 6,
+      "unit_id": 2,
+      "type": "speak",
+      "question": "Hello, how are you?",
+      "options": "",
+      "answer": "你好，你好吗？"
+    },
+    {
+      "id": 7,
+      "unit_id": 2,
+      "type": "speak",
+      "question": "My name is John.",
+      "options": "",
+      "answer": "我叫约翰。"
+    },
+    {
+      "id": 8,
+      "unit_id": 2,
+      "type": "fill",
+      "question": "Nice to ____ you. (见面)",
+      "options": "",
+      "answer": "meet"
+    },
+    {
+      "id": 9,
+      "unit_id": 2,
+      "type": "choice",
+      "question": "\"Goodbye\" 的意思是？",
+      "options": "[\"你好\",\"再见\",\"谢谢\",\"对不起\"]",
+      "answer": "再见"
+    },
+    {
+      "id": 10,
+      "unit_id": 2,
+      "type": "listen",
+      "question": "Good morning",
+      "options": "",
+      "answer": "早上好"
+    },
+    {
+      "id": 11,
+      "unit_id": 3,
+      "type": "choice",
+      "question": "I ___ a student.",
+      "options": "[\"am\",\"is\",\"are\",\"be\"]",
+      "answer": "am"
+    },
+    {
+      "id": 12,
+      "unit_id": 3,
+      "type": "choice",
+      "question": "She ___ a teacher.",
+      "options": "[\"am\",\"is\",\"are\",\"be\"]",
+      "answer": "is"
+    },
+    {
+      "id": 13,
+      "unit_id": 3,
+      "type": "fill",
+      "question": "They ____ friends.",
+      "options": "",
+      "answer": "are"
+    },
+    {
+      "id": 14,
+      "unit_id": 3,
+      "type": "choice",
+      "question": "We ___ happy.",
+      "options": "[\"am\",\"is\",\"are\",\"be\"]",
+      "answer": "are"
+    },
+    {
+      "id": 15,
+      "unit_id": 3,
+      "type": "fill",
+      "question": "He ____ a doctor.",
+      "options": "",
+      "answer": "is"
+    },
+    {
+      "id": 16,
+      "unit_id": 4,
+      "type": "listen",
+      "question": "How are you?",
+      "options": "",
+      "answer": "你好吗？"
+    },
+    {
+      "id": 17,
+      "unit_id": 4,
+      "type": "listen",
+      "question": "What is your name?",
+      "options": "",
+      "answer": "你叫什么名字？"
+    },
+    {
+      "id": 18,
+      "unit_id": 4,
+      "type": "choice",
+      "question": "听到的单词是？",
+      "options": "[\"Hello\",\"Help\",\"Hill\",\"Hell\"]",
+      "answer": "Hello"
+    },
+    {
+      "id": 19,
+      "unit_id": 4,
+      "type": "fill",
+      "question": "听到的问候语是：Good _______",
+      "options": "",
+      "answer": "morning"
+    },
+    {
+      "id": 20,
+      "unit_id": 4,
+      "type": "listen",
+      "question": "Thank you very much.",
+      "options": "",
+      "answer": "非常感谢。"
+    },
+    {
+      "id": 21,
+      "unit_id": 5,
+      "type": "flashcard",
+      "question": "あ",
+      "options": "",
+      "answer": "a"
+    },
+    {
+      "id": 22,
+      "unit_id": 5,
+      "type": "flashcard",
+      "question": "い",
+      "options": "",
+      "answer": "i"
+    },
+    {
+      "id": 23,
+      "unit_id": 5,
+      "type": "choice",
+      "question": "\"う\" 的罗马音是？",
+      "options": "[\"a\",\"i\",\"u\",\"e\"]",
+      "answer": "u"
+    },
+    {
+      "id": 24,
+      "unit_id": 5,
+      "type": "fill",
+      "question": "\"e\" 对应的平假名是？",
+      "options": "",
+      "answer": "え"
+    },
+    {
+      "id": 25,
+      "unit_id": 5,
+      "type": "listen",
+      "question": "おはよう",
+      "options": "",
+      "answer": "早上好"
+    },
+    {
+      "id": 26,
+      "unit_id": 6,
+      "type": "flashcard",
+      "question": "か",
+      "options": "",
+      "answer": "ka"
+    },
+    {
+      "id": 27,
+      "unit_id": 6,
+      "type": "flashcard",
+      "question": "き",
+      "options": "",
+      "answer": "ki"
+    },
+    {
+      "id": 28,
+      "unit_id": 6,
+      "type": "choice",
+      "question": "\"く\" 的罗马音是？",
+      "options": "[\"ka\",\"ki\",\"ku\",\"ke\"]",
+      "answer": "ku"
+    },
+    {
+      "id": 29,
+      "unit_id": 6,
+      "type": "fill",
+      "question": "\"ko\" 对应的平假名是？",
+      "options": "",
+      "answer": "こ"
+    },
+    {
+      "id": 30,
+      "unit_id": 6,
+      "type": "listen",
+      "question": "こんにちは",
+      "options": "",
+      "answer": "你好"
+    },
+    {
+      "id": 31,
+      "unit_id": 7,
+      "type": "speak",
+      "question": "こんにちは",
+      "options": "",
+      "answer": "你好"
+    },
+    {
+      "id": 32,
+      "unit_id": 7,
+      "type": "speak",
+      "question": "ありがとう",
+      "options": "",
+      "answer": "谢谢"
+    },
+    {
+      "id": 33,
+      "unit_id": 7,
+      "type": "choice",
+      "question": "\"すみません\" 的意思是？",
+      "options": "[\"谢谢\",\"对不起\",\"你好\",\"再见\"]",
+      "answer": "对不起"
+    },
+    {
+      "id": 34,
+      "unit_id": 7,
+      "type": "fill",
+      "question": "さようなら 的意思是？",
+      "options": "",
+      "answer": "再见"
+    },
+    {
+      "id": 35,
+      "unit_id": 7,
+      "type": "listen",
+      "question": "おやすみなさい",
+      "options": "",
+      "answer": "晚安"
+    },
+    {
+      "id": 36,
+      "unit_id": 8,
+      "type": "listen",
+      "question": "おはようございます",
+      "options": "",
+      "answer": "早上好（敬语）"
+    },
+    {
+      "id": 37,
+      "unit_id": 8,
+      "type": "listen",
+      "question": "ありがとうございます",
+      "options": "",
+      "answer": "谢谢（敬语）"
+    },
+    {
+      "id": 38,
+      "unit_id": 8,
+      "type": "choice",
+      "question": "听到的问候语是？",
+      "options": "[\"おはよう\",\"こんにちは\",\"こんばんは\",\"さようなら\"]",
+      "answer": "こんにちは"
+    },
+    {
+      "id": 39,
+      "unit_id": 8,
+      "type": "fill",
+      "question": "听到的感谢语是：ありがとう _______",
+      "options": "",
+      "answer": "ございます"
+    },
+    {
+      "id": 40,
+      "unit_id": 8,
+      "type": "listen",
+      "question": "いただきます",
+      "options": "",
+      "answer": "我开动了"
+    },
+    {
+      "id": 41,
+      "unit_id": 9,
+      "type": "flashcard",
+      "question": "ㄱ",
+      "options": "",
+      "answer": "g/k"
+    },
+    {
+      "id": 42,
+      "unit_id": 9,
+      "type": "flashcard",
+      "question": "ㄴ",
+      "options": "",
+      "answer": "n"
+    },
+    {
+      "id": 43,
+      "unit_id": 9,
+      "type": "choice",
+      "question": "\"ㄷ\" 的发音是？",
+      "options": "[\"g/k\",\"n\",\"d/t\",\"r/l\"]",
+      "answer": "d/t"
+    },
+    {
+      "id": 44,
+      "unit_id": 9,
+      "type": "fill",
+      "question": "\"m\" 对应的韩文辅音是？",
+      "options": "",
+      "answer": "ㅁ"
+    },
+    {
+      "id": 45,
+      "unit_id": 9,
+      "type": "listen",
+      "question": "안녕",
+      "options": "",
+      "answer": "你好"
+    },
+    {
+      "id": 46,
+      "unit_id": 10,
+      "type": "flashcard",
+      "question": "ㅏ",
+      "options": "",
+      "answer": "a"
+    },
+    {
+      "id": 47,
+      "unit_id": 10,
+      "type": "flashcard",
+      "question": "ㅓ",
+      "options": "",
+      "answer": "eo"
+    },
+    {
+      "id": 48,
+      "unit_id": 10,
+      "type": "choice",
+      "question": "\"ㅗ\" 的发音是？",
+      "options": "[\"a\",\"eo\",\"o\",\"u\"]",
+      "answer": "o"
+    },
+    {
+      "id": 49,
+      "unit_id": 10,
+      "type": "fill",
+      "question": "\"i\" 对应的韩文元音是？",
+      "options": "",
+      "answer": "ㅣ"
+    },
+    {
+      "id": 50,
+      "unit_id": 10,
+      "type": "listen",
+      "question": "감사합니다",
+      "options": "",
+      "answer": "谢谢"
+    },
+    {
+      "id": 51,
+      "unit_id": 11,
+      "type": "speak",
+      "question": "안녕하세요",
+      "options": "",
+      "answer": "你好"
+    },
+    {
+      "id": 52,
+      "unit_id": 11,
+      "type": "speak",
+      "question": "감사합니다",
+      "options": "",
+      "answer": "谢谢"
+    },
+    {
+      "id": 53,
+      "unit_id": 11,
+      "type": "choice",
+      "question": "\"죄송합니다\" 的意思是？",
+      "options": "[\"谢谢\",\"对不起\",\"你好\",\"再见\"]",
+      "answer": "对不起"
+    },
+    {
+      "id": 54,
+      "unit_id": 11,
+      "type": "fill",
+      "question": "안녕히 계세요 的意思是？",
+      "options": "",
+      "answer": "再见（对留下的人说）"
+    },
+    {
+      "id": 55,
+      "unit_id": 11,
+      "type": "listen",
+      "question": "사랑해요",
+      "options": "",
+      "answer": "我爱你"
+    },
+    {
+      "id": 56,
+      "unit_id": 12,
+      "type": "listen",
+      "question": "안녕하세요",
+      "options": "",
+      "answer": "你好"
+    },
+    {
+      "id": 57,
+      "unit_id": 12,
+      "type": "listen",
+      "question": "감사합니다",
+      "options": "",
+      "answer": "谢谢"
+    },
+    {
+      "id": 58,
+      "unit_id": 12,
+      "type": "choice",
+      "question": "听到的问候语是？",
+      "options": "[\"안녕하세요\",\"감사합니다\",\"죄송합니다\",\"사랑해요\"]",
+      "answer": "안녕하세요"
+    },
+    {
+      "id": 59,
+      "unit_id": 12,
+      "type": "fill",
+      "question": "听到的感谢语是：_______",
+      "options": "",
+      "answer": "감사합니다"
+    },
+    {
+      "id": 60,
+      "unit_id": 12,
+      "type": "listen",
+      "question": "맛있어요",
+      "options": "",
+      "answer": "好吃"
+    },
+    {
+      "id": 61,
+      "unit_id": 13,
+      "type": "choice",
+      "question": "练习 1",
+      "options": "[\"选项A\",\"选项B\",\"选项C\",\"选项D\"]",
+      "answer": "选项A"
+    },
+    {
+      "id": 62,
+      "unit_id": 13,
+      "type": "choice",
+      "question": "练习 2",
+      "options": "[\"选项A\",\"选项B\",\"选项C\",\"选项D\"]",
+      "answer": "选项B"
+    },
+    {
+      "id": 63,
+      "unit_id": 13,
+      "type": "choice",
+      "question": "练习 3",
+      "options": "[\"选项A\",\"选项B\",\"选项C\",\"选项D\"]",
+      "answer": "选项C"
+    },
+    {
+      "id": 64,
+      "unit_id": 13,
+      "type": "fill",
+      "question": "请填写正确答案",
+      "options": "",
+      "answer": "正确答案"
+    },
+    {
+      "id": 65,
+      "unit_id": 13,
+      "type": "choice",
+      "question": "练习 5",
+      "options": "[\"选项A\",\"选项B\",\"选项C\",\"选项D\"]",
+      "answer": "选项A"
+    },
+    {
+      "id": 66,
+      "unit_id": 14,
+      "type": "choice",
+      "question": "练习 1",
+      "options": "[\"选项A\",\"选项B\",\"选项C\",\"选项D\"]",
+      "answer": "选项A"
+    },
+    {
+      "id": 67,
+      "unit_id": 14,
+      "type": "choice",
+      "question": "练习 2",
+      "options": "[\"选项A\",\"选项B\",\"选项C\",\"选项D\"]",
+      "answer": "选项B"
+    },
+    {
+      "id": 68,
+      "unit_id": 14,
+      "type": "choice",
+      "question": "练习 3",
+      "options": "[\"选项A\",\"选项B\",\"选项C\",\"选项D\"]",
+      "answer": "选项C"
+    },
+    {
+      "id": 69,
+      "unit_id": 14,
+      "type": "fill",
+      "question": "请填写正确答案",
+      "options": "",
+      "answer": "正确答案"
+    },
+    {
+      "id": 70,
+      "unit_id": 14,
+      "type": "choice",
+      "question": "练习 5",
+      "options": "[\"选项A\",\"选项B\",\"选项C\",\"选项D\"]",
+      "answer": "选项A"
+    },
+    {
+      "id": 71,
+      "unit_id": 15,
+      "type": "choice",
+      "question": "练习 1",
+      "options": "[\"选项A\",\"选项B\",\"选项C\",\"选项D\"]",
+      "answer": "选项A"
+    },
+    {
+      "id": 72,
+      "unit_id": 15,
+      "type": "choice",
+      "question": "练习 2",
+      "options": "[\"选项A\",\"选项B\",\"选项C\",\"选项D\"]",
+      "answer": "选项B"
+    },
+    {
+      "id": 73,
+      "unit_id": 15,
+      "type": "choice",
+      "question": "练习 3",
+      "options": "[\"选项A\",\"选项B\",\"选项C\",\"选项D\"]",
+      "answer": "选项C"
+    },
+    {
+      "id": 74,
+      "unit_id": 15,
+      "type": "fill",
+      "question": "请填写正确答案",
+      "options": "",
+      "answer": "正确答案"
+    },
+    {
+      "id": 75,
+      "unit_id": 15,
+      "type": "choice",
+      "question": "练习 5",
+      "options": "[\"选项A\",\"选项B\",\"选项C\",\"选项D\"]",
+      "answer": "选项A"
+    },
+    {
+      "id": 76,
+      "unit_id": 16,
+      "type": "choice",
+      "question": "练习 1",
+      "options": "[\"选项A\",\"选项B\",\"选项C\",\"选项D\"]",
+      "answer": "选项A"
+    },
+    {
+      "id": 77,
+      "unit_id": 16,
+      "type": "choice",
+      "question": "练习 2",
+      "options": "[\"选项A\",\"选项B\",\"选项C\",\"选项D\"]",
+      "answer": "选项B"
+    },
+    {
+      "id": 78,
+      "unit_id": 16,
+      "type": "choice",
+      "question": "练习 3",
+      "options": "[\"选项A\",\"选项B\",\"选项C\",\"选项D\"]",
+      "answer": "选项C"
+    },
+    {
+      "id": 79,
+      "unit_id": 16,
+      "type": "fill",
+      "question": "请填写正确答案",
+      "options": "",
+      "answer": "正确答案"
+    },
+    {
+      "id": 80,
+      "unit_id": 16,
+      "type": "choice",
+      "question": "练习 5",
+      "options": "[\"选项A\",\"选项B\",\"选项C\",\"选项D\"]",
+      "answer": "选项A"
+    },
+    {
+      "id": 81,
+      "unit_id": 17,
+      "type": "choice",
+      "question": "练习 1",
+      "options": "[\"选项A\",\"选项B\",\"选项C\",\"选项D\"]",
+      "answer": "选项A"
+    },
+    {
+      "id": 82,
+      "unit_id": 17,
+      "type": "choice",
+      "question": "练习 2",
+      "options": "[\"选项A\",\"选项B\",\"选项C\",\"选项D\"]",
+      "answer": "选项B"
+    },
+    {
+      "id": 83,
+      "unit_id": 17,
+      "type": "choice",
+      "question": "练习 3",
+      "options": "[\"选项A\",\"选项B\",\"选项C\",\"选项D\"]",
+      "answer": "选项C"
+    },
+    {
+      "id": 84,
+      "unit_id": 17,
+      "type": "fill",
+      "question": "请填写正确答案",
+      "options": "",
+      "answer": "正确答案"
+    },
+    {
+      "id": 85,
+      "unit_id": 17,
+      "type": "choice",
+      "question": "练习 5",
+      "options": "[\"选项A\",\"选项B\",\"选项C\",\"选项D\"]",
+      "answer": "选项A"
+    },
+    {
+      "id": 86,
+      "unit_id": 18,
+      "type": "choice",
+      "question": "练习 1",
+      "options": "[\"选项A\",\"选项B\",\"选项C\",\"选项D\"]",
+      "answer": "选项A"
+    },
+    {
+      "id": 87,
+      "unit_id": 18,
+      "type": "choice",
+      "question": "练习 2",
+      "options": "[\"选项A\",\"选项B\",\"选项C\",\"选项D\"]",
+      "answer": "选项B"
+    },
+    {
+      "id": 88,
+      "unit_id": 18,
+      "type": "choice",
+      "question": "练习 3",
+      "options": "[\"选项A\",\"选项B\",\"选项C\",\"选项D\"]",
+      "answer": "选项C"
+    },
+    {
+      "id": 89,
+      "unit_id": 18,
+      "type": "fill",
+      "question": "请填写正确答案",
+      "options": "",
+      "answer": "正确答案"
+    },
+    {
+      "id": 90,
+      "unit_id": 18,
+      "type": "choice",
+      "question": "练习 5",
+      "options": "[\"选项A\",\"选项B\",\"选项C\",\"选项D\"]",
+      "answer": "选项A"
+    },
+    {
+      "id": 91,
+      "unit_id": 19,
+      "type": "choice",
+      "question": "练习 1",
+      "options": "[\"选项A\",\"选项B\",\"选项C\",\"选项D\"]",
+      "answer": "选项A"
+    },
+    {
+      "id": 92,
+      "unit_id": 19,
+      "type": "choice",
+      "question": "练习 2",
+      "options": "[\"选项A\",\"选项B\",\"选项C\",\"选项D\"]",
+      "answer": "选项B"
+    },
+    {
+      "id": 93,
+      "unit_id": 19,
+      "type": "choice",
+      "question": "练习 3",
+      "options": "[\"选项A\",\"选项B\",\"选项C\",\"选项D\"]",
+      "answer": "选项C"
+    },
+    {
+      "id": 94,
+      "unit_id": 19,
+      "type": "fill",
+      "question": "请填写正确答案",
+      "options": "",
+      "answer": "正确答案"
+    },
+    {
+      "id": 95,
+      "unit_id": 19,
+      "type": "choice",
+      "question": "练习 5",
+      "options": "[\"选项A\",\"选项B\",\"选项C\",\"选项D\"]",
+      "answer": "选项A"
+    },
+    {
+      "id": 96,
+      "unit_id": 20,
+      "type": "choice",
+      "question": "练习 1",
+      "options": "[\"选项A\",\"选项B\",\"选项C\",\"选项D\"]",
+      "answer": "选项A"
+    },
+    {
+      "id": 97,
+      "unit_id": 20,
+      "type": "choice",
+      "question": "练习 2",
+      "options": "[\"选项A\",\"选项B\",\"选项C\",\"选项D\"]",
+      "answer": "选项B"
+    },
+    {
+      "id": 98,
+      "unit_id": 20,
+      "type": "choice",
+      "question": "练习 3",
+      "options": "[\"选项A\",\"选项B\",\"选项C\",\"选项D\"]",
+      "answer": "选项C"
+    },
+    {
+      "id": 99,
+      "unit_id": 20,
+      "type": "fill",
+      "question": "请填写正确答案",
+      "options": "",
+      "answer": "正确答案"
+    },
+    {
+      "id": 100,
+      "unit_id": 20,
+      "type": "choice",
+      "question": "练习 5",
+      "options": "[\"选项A\",\"选项B\",\"选项C\",\"选项D\"]",
+      "answer": "选项A"
+    },
+    {
+      "id": 101,
+      "unit_id": 21,
+      "type": "choice",
+      "question": "练习 1",
+      "options": "[\"选项A\",\"选项B\",\"选项C\",\"选项D\"]",
+      "answer": "选项A"
+    },
+    {
+      "id": 102,
+      "unit_id": 21,
+      "type": "choice",
+      "question": "练习 2",
+      "options": "[\"选项A\",\"选项B\",\"选项C\",\"选项D\"]",
+      "answer": "选项B"
+    },
+    {
+      "id": 103,
+      "unit_id": 21,
+      "type": "choice",
+      "question": "练习 3",
+      "options": "[\"选项A\",\"选项B\",\"选项C\",\"选项D\"]",
+      "answer": "选项C"
+    },
+    {
+      "id": 104,
+      "unit_id": 21,
+      "type": "fill",
+      "question": "请填写正确答案",
+      "options": "",
+      "answer": "正确答案"
+    },
+    {
+      "id": 105,
+      "unit_id": 21,
+      "type": "choice",
+      "question": "练习 5",
+      "options": "[\"选项A\",\"选项B\",\"选项C\",\"选项D\"]",
+      "answer": "选项A"
+    },
+    {
+      "id": 106,
+      "unit_id": 22,
+      "type": "choice",
+      "question": "练习 1",
+      "options": "[\"选项A\",\"选项B\",\"选项C\",\"选项D\"]",
+      "answer": "选项A"
+    },
+    {
+      "id": 107,
+      "unit_id": 22,
+      "type": "choice",
+      "question": "练习 2",
+      "options": "[\"选项A\",\"选项B\",\"选项C\",\"选项D\"]",
+      "answer": "选项B"
+    },
+    {
+      "id": 108,
+      "unit_id": 22,
+      "type": "choice",
+      "question": "练习 3",
+      "options": "[\"选项A\",\"选项B\",\"选项C\",\"选项D\"]",
+      "answer": "选项C"
+    },
+    {
+      "id": 109,
+      "unit_id": 22,
+      "type": "fill",
+      "question": "请填写正确答案",
+      "options": "",
+      "answer": "正确答案"
+    },
+    {
+      "id": 110,
+      "unit_id": 22,
+      "type": "choice",
+      "question": "练习 5",
+      "options": "[\"选项A\",\"选项B\",\"选项C\",\"选项D\"]",
+      "answer": "选项A"
+    },
+    {
+      "id": 111,
+      "unit_id": 23,
+      "type": "choice",
+      "question": "练习 1",
+      "options": "[\"选项A\",\"选项B\",\"选项C\",\"选项D\"]",
+      "answer": "选项A"
+    },
+    {
+      "id": 112,
+      "unit_id": 23,
+      "type": "choice",
+      "question": "练习 2",
+      "options": "[\"选项A\",\"选项B\",\"选项C\",\"选项D\"]",
+      "answer": "选项B"
+    },
+    {
+      "id": 113,
+      "unit_id": 23,
+      "type": "choice",
+      "question": "练习 3",
+      "options": "[\"选项A\",\"选项B\",\"选项C\",\"选项D\"]",
+      "answer": "选项C"
+    },
+    {
+      "id": 114,
+      "unit_id": 23,
+      "type": "fill",
+      "question": "请填写正确答案",
+      "options": "",
+      "answer": "正确答案"
+    },
+    {
+      "id": 115,
+      "unit_id": 23,
+      "type": "choice",
+      "question": "练习 5",
+      "options": "[\"选项A\",\"选项B\",\"选项C\",\"选项D\"]",
+      "answer": "选项A"
+    },
+    {
+      "id": 116,
+      "unit_id": 24,
+      "type": "choice",
+      "question": "练习 1",
+      "options": "[\"选项A\",\"选项B\",\"选项C\",\"选项D\"]",
+      "answer": "选项A"
+    },
+    {
+      "id": 117,
+      "unit_id": 24,
+      "type": "choice",
+      "question": "练习 2",
+      "options": "[\"选项A\",\"选项B\",\"选项C\",\"选项D\"]",
+      "answer": "选项B"
+    },
+    {
+      "id": 118,
+      "unit_id": 24,
+      "type": "choice",
+      "question": "练习 3",
+      "options": "[\"选项A\",\"选项B\",\"选项C\",\"选项D\"]",
+      "answer": "选项C"
+    },
+    {
+      "id": 119,
+      "unit_id": 24,
+      "type": "fill",
+      "question": "请填写正确答案",
+      "options": "",
+      "answer": "正确答案"
+    },
+    {
+      "id": 120,
+      "unit_id": 24,
+      "type": "choice",
+      "question": "练习 5",
+      "options": "[\"选项A\",\"选项B\",\"选项C\",\"选项D\"]",
+      "answer": "选项A"
+    },
+    {
+      "id": 121,
+      "unit_id": 25,
+      "type": "choice",
+      "question": "练习 1",
+      "options": "[\"选项A\",\"选项B\",\"选项C\",\"选项D\"]",
+      "answer": "选项A"
+    },
+    {
+      "id": 122,
+      "unit_id": 25,
+      "type": "choice",
+      "question": "练习 2",
+      "options": "[\"选项A\",\"选项B\",\"选项C\",\"选项D\"]",
+      "answer": "选项B"
+    },
+    {
+      "id": 123,
+      "unit_id": 25,
+      "type": "choice",
+      "question": "练习 3",
+      "options": "[\"选项A\",\"选项B\",\"选项C\",\"选项D\"]",
+      "answer": "选项C"
+    },
+    {
+      "id": 124,
+      "unit_id": 25,
+      "type": "fill",
+      "question": "请填写正确答案",
+      "options": "",
+      "answer": "正确答案"
+    },
+    {
+      "id": 125,
+      "unit_id": 25,
+      "type": "choice",
+      "question": "练习 5",
+      "options": "[\"选项A\",\"选项B\",\"选项C\",\"选项D\"]",
+      "answer": "选项A"
+    },
+    {
+      "id": 126,
+      "unit_id": 26,
+      "type": "choice",
+      "question": "练习 1",
+      "options": "[\"选项A\",\"选项B\",\"选项C\",\"选项D\"]",
+      "answer": "选项A"
+    },
+    {
+      "id": 127,
+      "unit_id": 26,
+      "type": "choice",
+      "question": "练习 2",
+      "options": "[\"选项A\",\"选项B\",\"选项C\",\"选项D\"]",
+      "answer": "选项B"
+    },
+    {
+      "id": 128,
+      "unit_id": 26,
+      "type": "choice",
+      "question": "练习 3",
+      "options": "[\"选项A\",\"选项B\",\"选项C\",\"选项D\"]",
+      "answer": "选项C"
+    },
+    {
+      "id": 129,
+      "unit_id": 26,
+      "type": "fill",
+      "question": "请填写正确答案",
+      "options": "",
+      "answer": "正确答案"
+    },
+    {
+      "id": 130,
+      "unit_id": 26,
+      "type": "choice",
+      "question": "练习 5",
+      "options": "[\"选项A\",\"选项B\",\"选项C\",\"选项D\"]",
+      "answer": "选项A"
+    },
+    {
+      "id": 131,
+      "unit_id": 27,
+      "type": "choice",
+      "question": "练习 1",
+      "options": "[\"选项A\",\"选项B\",\"选项C\",\"选项D\"]",
+      "answer": "选项A"
+    },
+    {
+      "id": 132,
+      "unit_id": 27,
+      "type": "choice",
+      "question": "练习 2",
+      "options": "[\"选项A\",\"选项B\",\"选项C\",\"选项D\"]",
+      "answer": "选项B"
+    },
+    {
+      "id": 133,
+      "unit_id": 27,
+      "type": "choice",
+      "question": "练习 3",
+      "options": "[\"选项A\",\"选项B\",\"选项C\",\"选项D\"]",
+      "answer": "选项C"
+    },
+    {
+      "id": 134,
+      "unit_id": 27,
+      "type": "fill",
+      "question": "请填写正确答案",
+      "options": "",
+      "answer": "正确答案"
+    },
+    {
+      "id": 135,
+      "unit_id": 27,
+      "type": "choice",
+      "question": "练习 5",
+      "options": "[\"选项A\",\"选项B\",\"选项C\",\"选项D\"]",
+      "answer": "选项A"
+    },
+    {
+      "id": 136,
+      "unit_id": 28,
+      "type": "choice",
+      "question": "练习 1",
+      "options": "[\"选项A\",\"选项B\",\"选项C\",\"选项D\"]",
+      "answer": "选项A"
+    },
+    {
+      "id": 137,
+      "unit_id": 28,
+      "type": "choice",
+      "question": "练习 2",
+      "options": "[\"选项A\",\"选项B\",\"选项C\",\"选项D\"]",
+      "answer": "选项B"
+    },
+    {
+      "id": 138,
+      "unit_id": 28,
+      "type": "choice",
+      "question": "练习 3",
+      "options": "[\"选项A\",\"选项B\",\"选项C\",\"选项D\"]",
+      "answer": "选项C"
+    },
+    {
+      "id": 139,
+      "unit_id": 28,
+      "type": "fill",
+      "question": "请填写正确答案",
+      "options": "",
+      "answer": "正确答案"
+    },
+    {
+      "id": 140,
+      "unit_id": 28,
+      "type": "choice",
+      "question": "练习 5",
+      "options": "[\"选项A\",\"选项B\",\"选项C\",\"选项D\"]",
+      "answer": "选项A"
+    },
+    {
+      "id": 141,
+      "unit_id": 29,
+      "type": "choice",
+      "question": "练习 1",
+      "options": "[\"选项A\",\"选项B\",\"选项C\",\"选项D\"]",
+      "answer": "选项A"
+    },
+    {
+      "id": 142,
+      "unit_id": 29,
+      "type": "choice",
+      "question": "练习 2",
+      "options": "[\"选项A\",\"选项B\",\"选项C\",\"选项D\"]",
+      "answer": "选项B"
+    },
+    {
+      "id": 143,
+      "unit_id": 29,
+      "type": "choice",
+      "question": "练习 3",
+      "options": "[\"选项A\",\"选项B\",\"选项C\",\"选项D\"]",
+      "answer": "选项C"
+    },
+    {
+      "id": 144,
+      "unit_id": 29,
+      "type": "fill",
+      "question": "请填写正确答案",
+      "options": "",
+      "answer": "正确答案"
+    },
+    {
+      "id": 145,
+      "unit_id": 29,
+      "type": "choice",
+      "question": "练习 5",
+      "options": "[\"选项A\",\"选项B\",\"选项C\",\"选项D\"]",
+      "answer": "选项A"
+    },
+    {
+      "id": 146,
+      "unit_id": 30,
+      "type": "choice",
+      "question": "练习 1",
+      "options": "[\"选项A\",\"选项B\",\"选项C\",\"选项D\"]",
+      "answer": "选项A"
+    },
+    {
+      "id": 147,
+      "unit_id": 30,
+      "type": "choice",
+      "question": "练习 2",
+      "options": "[\"选项A\",\"选项B\",\"选项C\",\"选项D\"]",
+      "answer": "选项B"
+    },
+    {
+      "id": 148,
+      "unit_id": 30,
+      "type": "choice",
+      "question": "练习 3",
+      "options": "[\"选项A\",\"选项B\",\"选项C\",\"选项D\"]",
+      "answer": "选项C"
+    },
+    {
+      "id": 149,
+      "unit_id": 30,
+      "type": "fill",
+      "question": "请填写正确答案",
+      "options": "",
+      "answer": "正确答案"
+    },
+    {
+      "id": 150,
+      "unit_id": 30,
+      "type": "choice",
+      "question": "练习 5",
+      "options": "[\"选项A\",\"选项B\",\"选项C\",\"选项D\"]",
+      "answer": "选项A"
+    },
+    {
+      "id": 151,
+      "unit_id": 31,
+      "type": "choice",
+      "question": "练习 1",
+      "options": "[\"选项A\",\"选项B\",\"选项C\",\"选项D\"]",
+      "answer": "选项A"
+    },
+    {
+      "id": 152,
+      "unit_id": 31,
+      "type": "choice",
+      "question": "练习 2",
+      "options": "[\"选项A\",\"选项B\",\"选项C\",\"选项D\"]",
+      "answer": "选项B"
+    },
+    {
+      "id": 153,
+      "unit_id": 31,
+      "type": "choice",
+      "question": "练习 3",
+      "options": "[\"选项A\",\"选项B\",\"选项C\",\"选项D\"]",
+      "answer": "选项C"
+    },
+    {
+      "id": 154,
+      "unit_id": 31,
+      "type": "fill",
+      "question": "请填写正确答案",
+      "options": "",
+      "answer": "正确答案"
+    },
+    {
+      "id": 155,
+      "unit_id": 31,
+      "type": "choice",
+      "question": "练习 5",
+      "options": "[\"选项A\",\"选项B\",\"选项C\",\"选项D\"]",
+      "answer": "选项A"
+    },
+    {
+      "id": 156,
+      "unit_id": 32,
+      "type": "choice",
+      "question": "练习 1",
+      "options": "[\"选项A\",\"选项B\",\"选项C\",\"选项D\"]",
+      "answer": "选项A"
+    },
+    {
+      "id": 157,
+      "unit_id": 32,
+      "type": "choice",
+      "question": "练习 2",
+      "options": "[\"选项A\",\"选项B\",\"选项C\",\"选项D\"]",
+      "answer": "选项B"
+    },
+    {
+      "id": 158,
+      "unit_id": 32,
+      "type": "choice",
+      "question": "练习 3",
+      "options": "[\"选项A\",\"选项B\",\"选项C\",\"选项D\"]",
+      "answer": "选项C"
+    },
+    {
+      "id": 159,
+      "unit_id": 32,
+      "type": "fill",
+      "question": "请填写正确答案",
+      "options": "",
+      "answer": "正确答案"
+    },
+    {
+      "id": 160,
+      "unit_id": 32,
+      "type": "choice",
+      "question": "练习 5",
+      "options": "[\"选项A\",\"选项B\",\"选项C\",\"选项D\"]",
+      "answer": "选项A"
+    },
+    {
+      "id": 161,
+      "unit_id": 33,
+      "type": "choice",
+      "question": "练习 1",
+      "options": "[\"选项A\",\"选项B\",\"选项C\",\"选项D\"]",
+      "answer": "选项A"
+    },
+    {
+      "id": 162,
+      "unit_id": 33,
+      "type": "choice",
+      "question": "练习 2",
+      "options": "[\"选项A\",\"选项B\",\"选项C\",\"选项D\"]",
+      "answer": "选项B"
+    },
+    {
+      "id": 163,
+      "unit_id": 33,
+      "type": "choice",
+      "question": "练习 3",
+      "options": "[\"选项A\",\"选项B\",\"选项C\",\"选项D\"]",
+      "answer": "选项C"
+    },
+    {
+      "id": 164,
+      "unit_id": 33,
+      "type": "fill",
+      "question": "请填写正确答案",
+      "options": "",
+      "answer": "正确答案"
+    },
+    {
+      "id": 165,
+      "unit_id": 33,
+      "type": "choice",
+      "question": "练习 5",
+      "options": "[\"选项A\",\"选项B\",\"选项C\",\"选项D\"]",
+      "answer": "选项A"
+    },
+    {
+      "id": 166,
+      "unit_id": 34,
+      "type": "choice",
+      "question": "练习 1",
+      "options": "[\"选项A\",\"选项B\",\"选项C\",\"选项D\"]",
+      "answer": "选项A"
+    },
+    {
+      "id": 167,
+      "unit_id": 34,
+      "type": "choice",
+      "question": "练习 2",
+      "options": "[\"选项A\",\"选项B\",\"选项C\",\"选项D\"]",
+      "answer": "选项B"
+    },
+    {
+      "id": 168,
+      "unit_id": 34,
+      "type": "choice",
+      "question": "练习 3",
+      "options": "[\"选项A\",\"选项B\",\"选项C\",\"选项D\"]",
+      "answer": "选项C"
+    },
+    {
+      "id": 169,
+      "unit_id": 34,
+      "type": "fill",
+      "question": "请填写正确答案",
+      "options": "",
+      "answer": "正确答案"
+    },
+    {
+      "id": 170,
+      "unit_id": 34,
+      "type": "choice",
+      "question": "练习 5",
+      "options": "[\"选项A\",\"选项B\",\"选项C\",\"选项D\"]",
+      "answer": "选项A"
+    },
+    {
+      "id": 171,
+      "unit_id": 35,
+      "type": "choice",
+      "question": "练习 1",
+      "options": "[\"选项A\",\"选项B\",\"选项C\",\"选项D\"]",
+      "answer": "选项A"
+    },
+    {
+      "id": 172,
+      "unit_id": 35,
+      "type": "choice",
+      "question": "练习 2",
+      "options": "[\"选项A\",\"选项B\",\"选项C\",\"选项D\"]",
+      "answer": "选项B"
+    },
+    {
+      "id": 173,
+      "unit_id": 35,
+      "type": "choice",
+      "question": "练习 3",
+      "options": "[\"选项A\",\"选项B\",\"选项C\",\"选项D\"]",
+      "answer": "选项C"
+    },
+    {
+      "id": 174,
+      "unit_id": 35,
+      "type": "fill",
+      "question": "请填写正确答案",
+      "options": "",
+      "answer": "正确答案"
+    },
+    {
+      "id": 175,
+      "unit_id": 35,
+      "type": "choice",
+      "question": "练习 5",
+      "options": "[\"选项A\",\"选项B\",\"选项C\",\"选项D\"]",
+      "answer": "选项A"
+    },
+    {
+      "id": 176,
+      "unit_id": 36,
+      "type": "choice",
+      "question": "练习 1",
+      "options": "[\"选项A\",\"选项B\",\"选项C\",\"选项D\"]",
+      "answer": "选项A"
+    },
+    {
+      "id": 177,
+      "unit_id": 36,
+      "type": "choice",
+      "question": "练习 2",
+      "options": "[\"选项A\",\"选项B\",\"选项C\",\"选项D\"]",
+      "answer": "选项B"
+    },
+    {
+      "id": 178,
+      "unit_id": 36,
+      "type": "choice",
+      "question": "练习 3",
+      "options": "[\"选项A\",\"选项B\",\"选项C\",\"选项D\"]",
+      "answer": "选项C"
+    },
+    {
+      "id": 179,
+      "unit_id": 36,
+      "type": "fill",
+      "question": "请填写正确答案",
+      "options": "",
+      "answer": "正确答案"
+    },
+    {
+      "id": 180,
+      "unit_id": 36,
+      "type": "choice",
+      "question": "练习 5",
+      "options": "[\"选项A\",\"选项B\",\"选项C\",\"选项D\"]",
+      "answer": "选项A"
+    },
+    {
+      "id": 181,
+      "unit_id": 37,
+      "type": "choice",
+      "question": "练习 1",
+      "options": "[\"选项A\",\"选项B\",\"选项C\",\"选项D\"]",
+      "answer": "选项A"
+    },
+    {
+      "id": 182,
+      "unit_id": 37,
+      "type": "choice",
+      "question": "练习 2",
+      "options": "[\"选项A\",\"选项B\",\"选项C\",\"选项D\"]",
+      "answer": "选项B"
+    },
+    {
+      "id": 183,
+      "unit_id": 37,
+      "type": "choice",
+      "question": "练习 3",
+      "options": "[\"选项A\",\"选项B\",\"选项C\",\"选项D\"]",
+      "answer": "选项C"
+    },
+    {
+      "id": 184,
+      "unit_id": 37,
+      "type": "fill",
+      "question": "请填写正确答案",
+      "options": "",
+      "answer": "正确答案"
+    },
+    {
+      "id": 185,
+      "unit_id": 37,
+      "type": "choice",
+      "question": "练习 5",
+      "options": "[\"选项A\",\"选项B\",\"选项C\",\"选项D\"]",
+      "answer": "选项A"
+    },
+    {
+      "id": 186,
+      "unit_id": 38,
+      "type": "choice",
+      "question": "练习 1",
+      "options": "[\"选项A\",\"选项B\",\"选项C\",\"选项D\"]",
+      "answer": "选项A"
+    },
+    {
+      "id": 187,
+      "unit_id": 38,
+      "type": "choice",
+      "question": "练习 2",
+      "options": "[\"选项A\",\"选项B\",\"选项C\",\"选项D\"]",
+      "answer": "选项B"
+    },
+    {
+      "id": 188,
+      "unit_id": 38,
+      "type": "choice",
+      "question": "练习 3",
+      "options": "[\"选项A\",\"选项B\",\"选项C\",\"选项D\"]",
+      "answer": "选项C"
+    },
+    {
+      "id": 189,
+      "unit_id": 38,
+      "type": "fill",
+      "question": "请填写正确答案",
+      "options": "",
+      "answer": "正确答案"
+    },
+    {
+      "id": 190,
+      "unit_id": 38,
+      "type": "choice",
+      "question": "练习 5",
+      "options": "[\"选项A\",\"选项B\",\"选项C\",\"选项D\"]",
+      "answer": "选项A"
+    },
+    {
+      "id": 191,
+      "unit_id": 39,
+      "type": "choice",
+      "question": "练习 1",
+      "options": "[\"选项A\",\"选项B\",\"选项C\",\"选项D\"]",
+      "answer": "选项A"
+    },
+    {
+      "id": 192,
+      "unit_id": 39,
+      "type": "choice",
+      "question": "练习 2",
+      "options": "[\"选项A\",\"选项B\",\"选项C\",\"选项D\"]",
+      "answer": "选项B"
+    },
+    {
+      "id": 193,
+      "unit_id": 39,
+      "type": "choice",
+      "question": "练习 3",
+      "options": "[\"选项A\",\"选项B\",\"选项C\",\"选项D\"]",
+      "answer": "选项C"
+    },
+    {
+      "id": 194,
+      "unit_id": 39,
+      "type": "fill",
+      "question": "请填写正确答案",
+      "options": "",
+      "answer": "正确答案"
+    },
+    {
+      "id": 195,
+      "unit_id": 39,
+      "type": "choice",
+      "question": "练习 5",
+      "options": "[\"选项A\",\"选项B\",\"选项C\",\"选项D\"]",
+      "answer": "选项A"
+    },
+    {
+      "id": 196,
+      "unit_id": 40,
+      "type": "choice",
+      "question": "练习 1",
+      "options": "[\"选项A\",\"选项B\",\"选项C\",\"选项D\"]",
+      "answer": "选项A"
+    },
+    {
+      "id": 197,
+      "unit_id": 40,
+      "type": "choice",
+      "question": "练习 2",
+      "options": "[\"选项A\",\"选项B\",\"选项C\",\"选项D\"]",
+      "answer": "选项B"
+    },
+    {
+      "id": 198,
+      "unit_id": 40,
+      "type": "choice",
+      "question": "练习 3",
+      "options": "[\"选项A\",\"选项B\",\"选项C\",\"选项D\"]",
+      "answer": "选项C"
+    },
+    {
+      "id": 199,
+      "unit_id": 40,
+      "type": "fill",
+      "question": "请填写正确答案",
+      "options": "",
+      "answer": "正确答案"
+    },
+    {
+      "id": 200,
+      "unit_id": 40,
+      "type": "choice",
+      "question": "练习 5",
+      "options": "[\"选项A\",\"选项B\",\"选项C\",\"选项D\"]",
+      "answer": "选项A"
+    },
+    {
+      "id": 201,
+      "unit_id": 41,
+      "type": "choice",
+      "question": "练习 1",
+      "options": "[\"选项A\",\"选项B\",\"选项C\",\"选项D\"]",
+      "answer": "选项A"
+    },
+    {
+      "id": 202,
+      "unit_id": 41,
+      "type": "choice",
+      "question": "练习 2",
+      "options": "[\"选项A\",\"选项B\",\"选项C\",\"选项D\"]",
+      "answer": "选项B"
+    },
+    {
+      "id": 203,
+      "unit_id": 41,
+      "type": "choice",
+      "question": "练习 3",
+      "options": "[\"选项A\",\"选项B\",\"选项C\",\"选项D\"]",
+      "answer": "选项C"
+    },
+    {
+      "id": 204,
+      "unit_id": 41,
+      "type": "fill",
+      "question": "请填写正确答案",
+      "options": "",
+      "answer": "正确答案"
+    },
+    {
+      "id": 205,
+      "unit_id": 41,
+      "type": "choice",
+      "question": "练习 5",
+      "options": "[\"选项A\",\"选项B\",\"选项C\",\"选项D\"]",
+      "answer": "选项A"
+    },
+    {
+      "id": 206,
+      "unit_id": 42,
+      "type": "choice",
+      "question": "练习 1",
+      "options": "[\"选项A\",\"选项B\",\"选项C\",\"选项D\"]",
+      "answer": "选项A"
+    },
+    {
+      "id": 207,
+      "unit_id": 42,
+      "type": "choice",
+      "question": "练习 2",
+      "options": "[\"选项A\",\"选项B\",\"选项C\",\"选项D\"]",
+      "answer": "选项B"
+    },
+    {
+      "id": 208,
+      "unit_id": 42,
+      "type": "choice",
+      "question": "练习 3",
+      "options": "[\"选项A\",\"选项B\",\"选项C\",\"选项D\"]",
+      "answer": "选项C"
+    },
+    {
+      "id": 209,
+      "unit_id": 42,
+      "type": "fill",
+      "question": "请填写正确答案",
+      "options": "",
+      "answer": "正确答案"
+    },
+    {
+      "id": 210,
+      "unit_id": 42,
+      "type": "choice",
+      "question": "练习 5",
+      "options": "[\"选项A\",\"选项B\",\"选项C\",\"选项D\"]",
+      "answer": "选项A"
+    },
+    {
+      "id": 211,
+      "unit_id": 43,
+      "type": "choice",
+      "question": "练习 1",
+      "options": "[\"选项A\",\"选项B\",\"选项C\",\"选项D\"]",
+      "answer": "选项A"
+    },
+    {
+      "id": 212,
+      "unit_id": 43,
+      "type": "choice",
+      "question": "练习 2",
+      "options": "[\"选项A\",\"选项B\",\"选项C\",\"选项D\"]",
+      "answer": "选项B"
+    },
+    {
+      "id": 213,
+      "unit_id": 43,
+      "type": "choice",
+      "question": "练习 3",
+      "options": "[\"选项A\",\"选项B\",\"选项C\",\"选项D\"]",
+      "answer": "选项C"
+    },
+    {
+      "id": 214,
+      "unit_id": 43,
+      "type": "fill",
+      "question": "请填写正确答案",
+      "options": "",
+      "answer": "正确答案"
+    },
+    {
+      "id": 215,
+      "unit_id": 43,
+      "type": "choice",
+      "question": "练习 5",
+      "options": "[\"选项A\",\"选项B\",\"选项C\",\"选项D\"]",
+      "answer": "选项A"
+    },
+    {
+      "id": 216,
+      "unit_id": 44,
+      "type": "choice",
+      "question": "练习 1",
+      "options": "[\"选项A\",\"选项B\",\"选项C\",\"选项D\"]",
+      "answer": "选项A"
+    },
+    {
+      "id": 217,
+      "unit_id": 44,
+      "type": "choice",
+      "question": "练习 2",
+      "options": "[\"选项A\",\"选项B\",\"选项C\",\"选项D\"]",
+      "answer": "选项B"
+    },
+    {
+      "id": 218,
+      "unit_id": 44,
+      "type": "choice",
+      "question": "练习 3",
+      "options": "[\"选项A\",\"选项B\",\"选项C\",\"选项D\"]",
+      "answer": "选项C"
+    },
+    {
+      "id": 219,
+      "unit_id": 44,
+      "type": "fill",
+      "question": "请填写正确答案",
+      "options": "",
+      "answer": "正确答案"
+    },
+    {
+      "id": 220,
+      "unit_id": 44,
+      "type": "choice",
+      "question": "练习 5",
+      "options": "[\"选项A\",\"选项B\",\"选项C\",\"选项D\"]",
+      "answer": "选项A"
+    },
+    {
+      "id": 221,
+      "unit_id": 45,
+      "type": "choice",
+      "question": "练习 1",
+      "options": "[\"选项A\",\"选项B\",\"选项C\",\"选项D\"]",
+      "answer": "选项A"
+    },
+    {
+      "id": 222,
+      "unit_id": 45,
+      "type": "choice",
+      "question": "练习 2",
+      "options": "[\"选项A\",\"选项B\",\"选项C\",\"选项D\"]",
+      "answer": "选项B"
+    },
+    {
+      "id": 223,
+      "unit_id": 45,
+      "type": "choice",
+      "question": "练习 3",
+      "options": "[\"选项A\",\"选项B\",\"选项C\",\"选项D\"]",
+      "answer": "选项C"
+    },
+    {
+      "id": 224,
+      "unit_id": 45,
+      "type": "fill",
+      "question": "请填写正确答案",
+      "options": "",
+      "answer": "正确答案"
+    },
+    {
+      "id": 225,
+      "unit_id": 45,
+      "type": "choice",
+      "question": "练习 5",
+      "options": "[\"选项A\",\"选项B\",\"选项C\",\"选项D\"]",
+      "answer": "选项A"
+    },
+    {
+      "id": 226,
+      "unit_id": 46,
+      "type": "choice",
+      "question": "练习 1",
+      "options": "[\"选项A\",\"选项B\",\"选项C\",\"选项D\"]",
+      "answer": "选项A"
+    },
+    {
+      "id": 227,
+      "unit_id": 46,
+      "type": "choice",
+      "question": "练习 2",
+      "options": "[\"选项A\",\"选项B\",\"选项C\",\"选项D\"]",
+      "answer": "选项B"
+    },
+    {
+      "id": 228,
+      "unit_id": 46,
+      "type": "choice",
+      "question": "练习 3",
+      "options": "[\"选项A\",\"选项B\",\"选项C\",\"选项D\"]",
+      "answer": "选项C"
+    },
+    {
+      "id": 229,
+      "unit_id": 46,
+      "type": "fill",
+      "question": "请填写正确答案",
+      "options": "",
+      "answer": "正确答案"
+    },
+    {
+      "id": 230,
+      "unit_id": 46,
+      "type": "choice",
+      "question": "练习 5",
+      "options": "[\"选项A\",\"选项B\",\"选项C\",\"选项D\"]",
+      "answer": "选项A"
+    },
+    {
+      "id": 231,
+      "unit_id": 47,
+      "type": "choice",
+      "question": "练习 1",
+      "options": "[\"选项A\",\"选项B\",\"选项C\",\"选项D\"]",
+      "answer": "选项A"
+    },
+    {
+      "id": 232,
+      "unit_id": 47,
+      "type": "choice",
+      "question": "练习 2",
+      "options": "[\"选项A\",\"选项B\",\"选项C\",\"选项D\"]",
+      "answer": "选项B"
+    },
+    {
+      "id": 233,
+      "unit_id": 47,
+      "type": "choice",
+      "question": "练习 3",
+      "options": "[\"选项A\",\"选项B\",\"选项C\",\"选项D\"]",
+      "answer": "选项C"
+    },
+    {
+      "id": 234,
+      "unit_id": 47,
+      "type": "fill",
+      "question": "请填写正确答案",
+      "options": "",
+      "answer": "正确答案"
+    },
+    {
+      "id": 235,
+      "unit_id": 47,
+      "type": "choice",
+      "question": "练习 5",
+      "options": "[\"选项A\",\"选项B\",\"选项C\",\"选项D\"]",
+      "answer": "选项A"
+    },
+    {
+      "id": 236,
+      "unit_id": 48,
+      "type": "choice",
+      "question": "练习 1",
+      "options": "[\"选项A\",\"选项B\",\"选项C\",\"选项D\"]",
+      "answer": "选项A"
+    },
+    {
+      "id": 237,
+      "unit_id": 48,
+      "type": "choice",
+      "question": "练习 2",
+      "options": "[\"选项A\",\"选项B\",\"选项C\",\"选项D\"]",
+      "answer": "选项B"
+    },
+    {
+      "id": 238,
+      "unit_id": 48,
+      "type": "choice",
+      "question": "练习 3",
+      "options": "[\"选项A\",\"选项B\",\"选项C\",\"选项D\"]",
+      "answer": "选项C"
+    },
+    {
+      "id": 239,
+      "unit_id": 48,
+      "type": "fill",
+      "question": "请填写正确答案",
+      "options": "",
+      "answer": "正确答案"
+    },
+    {
+      "id": 240,
+      "unit_id": 48,
+      "type": "choice",
+      "question": "练习 5",
+      "options": "[\"选项A\",\"选项B\",\"选项C\",\"选项D\"]",
+      "answer": "选项A"
+    },
+    {
+      "id": 241,
+      "unit_id": 49,
+      "type": "choice",
+      "question": "练习 1",
+      "options": "[\"选项A\",\"选项B\",\"选项C\",\"选项D\"]",
+      "answer": "选项A"
+    },
+    {
+      "id": 242,
+      "unit_id": 49,
+      "type": "choice",
+      "question": "练习 2",
+      "options": "[\"选项A\",\"选项B\",\"选项C\",\"选项D\"]",
+      "answer": "选项B"
+    },
+    {
+      "id": 243,
+      "unit_id": 49,
+      "type": "choice",
+      "question": "练习 3",
+      "options": "[\"选项A\",\"选项B\",\"选项C\",\"选项D\"]",
+      "answer": "选项C"
+    },
+    {
+      "id": 244,
+      "unit_id": 49,
+      "type": "fill",
+      "question": "请填写正确答案",
+      "options": "",
+      "answer": "正确答案"
+    },
+    {
+      "id": 245,
+      "unit_id": 49,
+      "type": "choice",
+      "question": "练习 5",
+      "options": "[\"选项A\",\"选项B\",\"选项C\",\"选项D\"]",
+      "answer": "选项A"
+    },
+    {
+      "id": 246,
+      "unit_id": 50,
+      "type": "choice",
+      "question": "练习 1",
+      "options": "[\"选项A\",\"选项B\",\"选项C\",\"选项D\"]",
+      "answer": "选项A"
+    },
+    {
+      "id": 247,
+      "unit_id": 50,
+      "type": "choice",
+      "question": "练习 2",
+      "options": "[\"选项A\",\"选项B\",\"选项C\",\"选项D\"]",
+      "answer": "选项B"
+    },
+    {
+      "id": 248,
+      "unit_id": 50,
+      "type": "choice",
+      "question": "练习 3",
+      "options": "[\"选项A\",\"选项B\",\"选项C\",\"选项D\"]",
+      "answer": "选项C"
+    },
+    {
+      "id": 249,
+      "unit_id": 50,
+      "type": "fill",
+      "question": "请填写正确答案",
+      "options": "",
+      "answer": "正确答案"
+    },
+    {
+      "id": 250,
+      "unit_id": 50,
+      "type": "choice",
+      "question": "练习 5",
+      "options": "[\"选项A\",\"选项B\",\"选项C\",\"选项D\"]",
+      "answer": "选项A"
+    },
+    {
+      "id": 251,
+      "unit_id": 51,
+      "type": "choice",
+      "question": "练习 1",
+      "options": "[\"选项A\",\"选项B\",\"选项C\",\"选项D\"]",
+      "answer": "选项A"
+    },
+    {
+      "id": 252,
+      "unit_id": 51,
+      "type": "choice",
+      "question": "练习 2",
+      "options": "[\"选项A\",\"选项B\",\"选项C\",\"选项D\"]",
+      "answer": "选项B"
+    },
+    {
+      "id": 253,
+      "unit_id": 51,
+      "type": "choice",
+      "question": "练习 3",
+      "options": "[\"选项A\",\"选项B\",\"选项C\",\"选项D\"]",
+      "answer": "选项C"
+    },
+    {
+      "id": 254,
+      "unit_id": 51,
+      "type": "fill",
+      "question": "请填写正确答案",
+      "options": "",
+      "answer": "正确答案"
+    },
+    {
+      "id": 255,
+      "unit_id": 51,
+      "type": "choice",
+      "question": "练习 5",
+      "options": "[\"选项A\",\"选项B\",\"选项C\",\"选项D\"]",
+      "answer": "选项A"
+    },
+    {
+      "id": 256,
+      "unit_id": 52,
+      "type": "choice",
+      "question": "练习 1",
+      "options": "[\"选项A\",\"选项B\",\"选项C\",\"选项D\"]",
+      "answer": "选项A"
+    },
+    {
+      "id": 257,
+      "unit_id": 52,
+      "type": "choice",
+      "question": "练习 2",
+      "options": "[\"选项A\",\"选项B\",\"选项C\",\"选项D\"]",
+      "answer": "选项B"
+    },
+    {
+      "id": 258,
+      "unit_id": 52,
+      "type": "choice",
+      "question": "练习 3",
+      "options": "[\"选项A\",\"选项B\",\"选项C\",\"选项D\"]",
+      "answer": "选项C"
+    },
+    {
+      "id": 259,
+      "unit_id": 52,
+      "type": "fill",
+      "question": "请填写正确答案",
+      "options": "",
+      "answer": "正确答案"
+    },
+    {
+      "id": 260,
+      "unit_id": 52,
+      "type": "choice",
+      "question": "练习 5",
+      "options": "[\"选项A\",\"选项B\",\"选项C\",\"选项D\"]",
+      "answer": "选项A"
+    },
+    {
+      "id": 261,
+      "unit_id": 53,
+      "type": "choice",
+      "question": "练习 1",
+      "options": "[\"选项A\",\"选项B\",\"选项C\",\"选项D\"]",
+      "answer": "选项A"
+    },
+    {
+      "id": 262,
+      "unit_id": 53,
+      "type": "choice",
+      "question": "练习 2",
+      "options": "[\"选项A\",\"选项B\",\"选项C\",\"选项D\"]",
+      "answer": "选项B"
+    },
+    {
+      "id": 263,
+      "unit_id": 53,
+      "type": "choice",
+      "question": "练习 3",
+      "options": "[\"选项A\",\"选项B\",\"选项C\",\"选项D\"]",
+      "answer": "选项C"
+    },
+    {
+      "id": 264,
+      "unit_id": 53,
+      "type": "fill",
+      "question": "请填写正确答案",
+      "options": "",
+      "answer": "正确答案"
+    },
+    {
+      "id": 265,
+      "unit_id": 53,
+      "type": "choice",
+      "question": "练习 5",
+      "options": "[\"选项A\",\"选项B\",\"选项C\",\"选项D\"]",
+      "answer": "选项A"
+    },
+    {
+      "id": 266,
+      "unit_id": 54,
+      "type": "choice",
+      "question": "练习 1",
+      "options": "[\"选项A\",\"选项B\",\"选项C\",\"选项D\"]",
+      "answer": "选项A"
+    },
+    {
+      "id": 267,
+      "unit_id": 54,
+      "type": "choice",
+      "question": "练习 2",
+      "options": "[\"选项A\",\"选项B\",\"选项C\",\"选项D\"]",
+      "answer": "选项B"
+    },
+    {
+      "id": 268,
+      "unit_id": 54,
+      "type": "choice",
+      "question": "练习 3",
+      "options": "[\"选项A\",\"选项B\",\"选项C\",\"选项D\"]",
+      "answer": "选项C"
+    },
+    {
+      "id": 269,
+      "unit_id": 54,
+      "type": "fill",
+      "question": "请填写正确答案",
+      "options": "",
+      "answer": "正确答案"
+    },
+    {
+      "id": 270,
+      "unit_id": 54,
+      "type": "choice",
+      "question": "练习 5",
+      "options": "[\"选项A\",\"选项B\",\"选项C\",\"选项D\"]",
+      "answer": "选项A"
+    },
+    {
+      "id": 271,
+      "unit_id": 55,
+      "type": "choice",
+      "question": "练习 1",
+      "options": "[\"选项A\",\"选项B\",\"选项C\",\"选项D\"]",
+      "answer": "选项A"
+    },
+    {
+      "id": 272,
+      "unit_id": 55,
+      "type": "choice",
+      "question": "练习 2",
+      "options": "[\"选项A\",\"选项B\",\"选项C\",\"选项D\"]",
+      "answer": "选项B"
+    },
+    {
+      "id": 273,
+      "unit_id": 55,
+      "type": "choice",
+      "question": "练习 3",
+      "options": "[\"选项A\",\"选项B\",\"选项C\",\"选项D\"]",
+      "answer": "选项C"
+    },
+    {
+      "id": 274,
+      "unit_id": 55,
+      "type": "fill",
+      "question": "请填写正确答案",
+      "options": "",
+      "answer": "正确答案"
+    },
+    {
+      "id": 275,
+      "unit_id": 55,
+      "type": "choice",
+      "question": "练习 5",
+      "options": "[\"选项A\",\"选项B\",\"选项C\",\"选项D\"]",
+      "answer": "选项A"
+    },
+    {
+      "id": 276,
+      "unit_id": 56,
+      "type": "choice",
+      "question": "练习 1",
+      "options": "[\"选项A\",\"选项B\",\"选项C\",\"选项D\"]",
+      "answer": "选项A"
+    },
+    {
+      "id": 277,
+      "unit_id": 56,
+      "type": "choice",
+      "question": "练习 2",
+      "options": "[\"选项A\",\"选项B\",\"选项C\",\"选项D\"]",
+      "answer": "选项B"
+    },
+    {
+      "id": 278,
+      "unit_id": 56,
+      "type": "choice",
+      "question": "练习 3",
+      "options": "[\"选项A\",\"选项B\",\"选项C\",\"选项D\"]",
+      "answer": "选项C"
+    },
+    {
+      "id": 279,
+      "unit_id": 56,
+      "type": "fill",
+      "question": "请填写正确答案",
+      "options": "",
+      "answer": "正确答案"
+    },
+    {
+      "id": 280,
+      "unit_id": 56,
+      "type": "choice",
+      "question": "练习 5",
+      "options": "[\"选项A\",\"选项B\",\"选项C\",\"选项D\"]",
+      "answer": "选项A"
+    },
+    {
+      "id": 281,
+      "unit_id": 57,
+      "type": "choice",
+      "question": "练习 1",
+      "options": "[\"选项A\",\"选项B\",\"选项C\",\"选项D\"]",
+      "answer": "选项A"
+    },
+    {
+      "id": 282,
+      "unit_id": 57,
+      "type": "choice",
+      "question": "练习 2",
+      "options": "[\"选项A\",\"选项B\",\"选项C\",\"选项D\"]",
+      "answer": "选项B"
+    },
+    {
+      "id": 283,
+      "unit_id": 57,
+      "type": "choice",
+      "question": "练习 3",
+      "options": "[\"选项A\",\"选项B\",\"选项C\",\"选项D\"]",
+      "answer": "选项C"
+    },
+    {
+      "id": 284,
+      "unit_id": 57,
+      "type": "fill",
+      "question": "请填写正确答案",
+      "options": "",
+      "answer": "正确答案"
+    },
+    {
+      "id": 285,
+      "unit_id": 57,
+      "type": "choice",
+      "question": "练习 5",
+      "options": "[\"选项A\",\"选项B\",\"选项C\",\"选项D\"]",
+      "answer": "选项A"
+    },
+    {
+      "id": 286,
+      "unit_id": 58,
+      "type": "choice",
+      "question": "练习 1",
+      "options": "[\"选项A\",\"选项B\",\"选项C\",\"选项D\"]",
+      "answer": "选项A"
+    },
+    {
+      "id": 287,
+      "unit_id": 58,
+      "type": "choice",
+      "question": "练习 2",
+      "options": "[\"选项A\",\"选项B\",\"选项C\",\"选项D\"]",
+      "answer": "选项B"
+    },
+    {
+      "id": 288,
+      "unit_id": 58,
+      "type": "choice",
+      "question": "练习 3",
+      "options": "[\"选项A\",\"选项B\",\"选项C\",\"选项D\"]",
+      "answer": "选项C"
+    },
+    {
+      "id": 289,
+      "unit_id": 58,
+      "type": "fill",
+      "question": "请填写正确答案",
+      "options": "",
+      "answer": "正确答案"
+    },
+    {
+      "id": 290,
+      "unit_id": 58,
+      "type": "choice",
+      "question": "练习 5",
+      "options": "[\"选项A\",\"选项B\",\"选项C\",\"选项D\"]",
+      "answer": "选项A"
+    },
+    {
+      "id": 291,
+      "unit_id": 59,
+      "type": "choice",
+      "question": "练习 1",
+      "options": "[\"选项A\",\"选项B\",\"选项C\",\"选项D\"]",
+      "answer": "选项A"
+    },
+    {
+      "id": 292,
+      "unit_id": 59,
+      "type": "choice",
+      "question": "练习 2",
+      "options": "[\"选项A\",\"选项B\",\"选项C\",\"选项D\"]",
+      "answer": "选项B"
+    },
+    {
+      "id": 293,
+      "unit_id": 59,
+      "type": "choice",
+      "question": "练习 3",
+      "options": "[\"选项A\",\"选项B\",\"选项C\",\"选项D\"]",
+      "answer": "选项C"
+    },
+    {
+      "id": 294,
+      "unit_id": 59,
+      "type": "fill",
+      "question": "请填写正确答案",
+      "options": "",
+      "answer": "正确答案"
+    },
+    {
+      "id": 295,
+      "unit_id": 59,
+      "type": "choice",
+      "question": "练习 5",
+      "options": "[\"选项A\",\"选项B\",\"选项C\",\"选项D\"]",
+      "answer": "选项A"
+    },
+    {
+      "id": 296,
+      "unit_id": 60,
+      "type": "choice",
+      "question": "练习 1",
+      "options": "[\"选项A\",\"选项B\",\"选项C\",\"选项D\"]",
+      "answer": "选项A"
+    },
+    {
+      "id": 297,
+      "unit_id": 60,
+      "type": "choice",
+      "question": "练习 2",
+      "options": "[\"选项A\",\"选项B\",\"选项C\",\"选项D\"]",
+      "answer": "选项B"
+    },
+    {
+      "id": 298,
+      "unit_id": 60,
+      "type": "choice",
+      "question": "练习 3",
+      "options": "[\"选项A\",\"选项B\",\"选项C\",\"选项D\"]",
+      "answer": "选项C"
+    },
+    {
+      "id": 299,
+      "unit_id": 60,
+      "type": "fill",
+      "question": "请填写正确答案",
+      "options": "",
+      "answer": "正确答案"
+    },
+    {
+      "id": 300,
+      "unit_id": 60,
+      "type": "choice",
+      "question": "练习 5",
+      "options": "[\"选项A\",\"选项B\",\"选项C\",\"选项D\"]",
+      "answer": "选项A"
+    }
+  ],
+  "user_progress": [],
+  "topics": [],
+  "checkins": [],
+  "badges": [
+    {
+      "id": 1,
+      "name": "初学者",
+      "description": "完成第一个单元",
+      "icon": "Star",
+      "condition": "complete_first_unit"
+    },
+    {
+      "id": 2,
+      "name": "勤奋学习者",
+      "description": "连续打卡7天",
+      "icon": "Flame",
+      "condition": "streak_7"
+    },
+    {
+      "id": 3,
+      "name": "坚持不懈",
+      "description": "连续打卡30天",
+      "icon": "Trophy",
+      "condition": "streak_30"
+    },
+    {
+      "id": 4,
+      "name": "单词达人",
+      "description": "掌握100个单词",
+      "icon": "BookOpen",
+      "condition": "words_100"
+    },
+    {
+      "id": 5,
+      "name": "语法大师",
+      "description": "完成10个语法单元",
+      "icon": "PenTool",
+      "condition": "grammar_10"
+    },
+    {
+      "id": 6,
+      "name": "社交达人",
+      "description": "发布5个话题",
+      "icon": "MessageCircle",
+      "condition": "topics_5"
+    },
+    {
+      "id": 7,
+      "name": "全能选手",
+      "description": "听说读写各完成5个单元",
+      "icon": "Award",
+      "condition": "all_skills_5"
+    },
+    {
+      "id": 8,
+      "name": "积分猎手",
+      "description": "累计获得1000积分",
+      "icon": "Zap",
+      "condition": "points_1000"
+    }
+  ],
+  "user_badges": []
+}

@@ -1,0 +1,70 @@
+#!/usr/bin/env python3
+from docx import Document
+from docx.shared import Pt, RGBColor, Cm
+from docx.enum.text import WD_ALIGN_PARAGRAPH
+from docx.oxml.ns import qn
+doc = Document()
+style = doc.styles['Normal']
+style.font.name = 'SimSun'; style.font.size = Pt(11)
+style.element.rPr.rFonts.set(qn('w:eastAsia'), 'SimSun')
+LQ = '\u201c'; RQ = '\u201d'
+def sfr(run, n='SimSun', sz=None, c=None, b=False):
+    run.font.name = n; run.element.rPr.rFonts.set(qn('w:eastAsia'), n)
+    if sz: run.font.size = Pt(sz)
+    if c: run.font.color.rgb = RGBColor(*c)
+    if b: run.font.bold = True
+def h1(t):
+    p = doc.add_heading(t,1)
+    for r in p.runs: sfr(r,'SimHei',18,(0,0,0),1)
+def h2(t):
+    p = doc.add_heading(t,2)
+    for r in p.runs: sfr(r,'SimHei',15,(0x33,0x33,0x33),1)
+def p(t):
+    para = doc.add_paragraph()
+    para.paragraph_format.first_line_indent = Cm(0.74); para.paragraph_format.line_spacing = Pt(22)
+    para.add_run(t); sfr(para.runs[0],'SimSun',11,(0x33,0x33,0x33))
+def q(t):
+    para = doc.add_paragraph()
+    para.paragraph_format.left_indent = Cm(1.5); para.paragraph_format.right_indent = Cm(1.5)
+    para.paragraph_format.line_spacing = Pt(22)
+    para.add_run(t); sfr(para.runs[0],'KaiTi',10.5,(0x55,0x55,0x55))
+
+tp = doc.add_paragraph(); tp.alignment = WD_ALIGN_PARAGRAPH.CENTER
+tp.add_run('\n\n\n\n')
+r = tp.add_run('《偏见》'); sfr(r,'SimHei',26,(0,0,0),1)
+r = tp.add_run('\n深度精读报告'); sfr(r,'SimHei',18,(0x55,0x55,0x55))
+r = tp.add_run('\n\n珍妮弗·埃伯哈特'); sfr(r,'KaiTi',12,(0x88,0x88,0x88))
+tp.add_run('\n\n\n\n\n\n\n')
+
+h1('一、核心框架')
+p(f'{LQ}偏见{RQ}斯坦福教授埃伯哈特代表作。核心论点：隐性偏见是所有人认知自动机制而非少数人道德缺陷。')
+
+h1('二、各章精要')
+h2('第一至二章')
+p('内隐联想测试。文化环境自动关联学习。隐性偏见的产生机制。')
+h2('第三至四章')
+p('与警方合作二十年。眼动追踪实验。偏见可管理。)
+h2('第五至六章')
+p('1992年暴动冲击研究。儿童三岁起识别种族偏好。)
+h2('第七至八章')
+p('居住隔离。教师期待受种族影响。刻板印象威胁。')
+h2('第九章')
+p('弗洛伊德等案例。司法每环节的偏见影响。')
+h2('第十章与结论')
+p(f'代价是道德也是经济。偏见不是不可改变命运。')
+
+h1('三、金句')
+for qt in ['偏见是所有人认知自动机制', '偏见不是不可改变命运']:
+    q(LQ + qt + RQ + '\n')
+
+h1('四、践行')
+h2('4.1 承认自己有偏见')
+p('承认是改变第一步。')
+h2('4.2 跨群体接触')
+p('真实平等关系减少偏见。')
+h2('4.3 制度设计')
+p('匿名简历结构化面试。)
+
+out = '/Users/fan/Documents/Project/偏见_深度精读报告.docx'
+doc.save(out)
+print('Saved: ' + out)
